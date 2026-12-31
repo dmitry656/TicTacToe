@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ход: X"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <GridLayout
+        android:id="@+id/gridBoard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:rowCount="3"
+        android:columnCount="3"
+        android:layout_marginBottom="24dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn00"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_margin="4dp"
+            android:textSize="32sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn01"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_margin="4dp"
+            android:textSize="32sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn02"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_margin="4dp"
+            android:textSize="32sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn10"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_margin="4dp"
+            android:textSize="32sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn11"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_margin="4dp"
+            android:textSize="32sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn12"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_margin="4dp"
+            android:textSize="32sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn20"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_margin="4dp"
+            android:textSize="32sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn21"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_margin="4dp"
+            android:textSize="32sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn22"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_margin="4dp"
+            android:textSize="32sp" />
+
+    </GridLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRestart"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Начать заново"
+        android:layout_marginBottom="12dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAbout"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Об авторах" />
+
+</LinearLayout>
